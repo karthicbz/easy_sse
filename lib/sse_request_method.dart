@@ -1,0 +1,1 @@
+enum SseRequestMethod { get, post }
